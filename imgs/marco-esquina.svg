@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a3d82"/>
+      <stop offset="1" stop-color="#1673d1"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#03275c"/>
+      <stop offset="1" stop-color="#0a4a98"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5cc8ff"/>
+      <stop offset="1" stop-color="#2a8ef0"/>
+    </linearGradient>
+  </defs>
+  <!-- banda exterior -->
+  <polygon points="200,58 200,200 58,200" fill="url(#g1)"/>
+  <!-- triángulo interior, más oscuro -->
+  <polygon points="200,112 200,200 112,200" fill="url(#g2)"/>
+  <!-- escalones claros que cruzan la banda -->
+  <g transform="translate(118 142) rotate(-45)">
+    <rect x="-10" y="-8" width="20" height="40" rx="1.5" fill="url(#g3)"/>
+  </g>
+  <g transform="translate(152 108) rotate(-45)">
+    <rect x="-10" y="-8" width="20" height="40" rx="1.5" fill="url(#g3)"/>
+  </g>
+  <!-- filo luminoso en el borde diagonal -->
+  <line x1="200" y1="58" x2="58" y2="200" stroke="#6fd0ff" stroke-width="2" stroke-opacity=".75"/>
+</svg>
